@@ -1,4 +1,3 @@
-Welcome to the hardware-checkout wiki!
 # Hardware Checkout
 ## These are the items checked out:
 
