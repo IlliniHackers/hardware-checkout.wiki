@@ -3,3 +3,4 @@
 
 Item        | Student           | NetID  | ID on File |  Venmo |
 | ------------- |-------------| -----| -----| --------|
+| Raspberry Pi | SigOps (Kevin Wang) | | | |
